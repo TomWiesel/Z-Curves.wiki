@@ -1,0 +1,1 @@
+Use your mouse or trackpad
